@@ -8,9 +8,9 @@
       "status": "active",
       "image": "events-images/sgc-icon.png",
       "type": "Latest Update to App",  
-      "datetime": "Nov 7",
-      "location": "Meetings & Events",
-      "note": "Added Nov 7 meeting to Meetings; Removed Oct meeting  & added Dec and Jan in Events"
+      "datetime": "Nov 29",
+      "location": "Updated Events",
+      "note": "Removed Nov lunch"
      },
      {
       "status": "archived",
@@ -69,14 +69,7 @@
       "location": "Linda's house",
       "note": ""
      },
-     {
-      "status": "active",
-      "image": "events-images/salad.png",
-      "type": "No Lunch",  
-      "datetime": "Wednesday Nov 18",
-      "location": "CANCELLED",
-      "note": ""
-     },
+     
      {
       "status": "active",
       "image": "events-images/4-women-with-drinks.jpg",
