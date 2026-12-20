@@ -8,7 +8,7 @@
       "status": "active",
       "image": "events-images/sgc-icon.png",
       "type": "Latest Update to App",  
-      "datetime": "Dec 320",
+      "datetime": "Dec 20",
       "location": "Updated Events & Meetings & Daily Inspiration",
       "note": "Updated after Dec 19 meeting"
      },
@@ -71,10 +71,10 @@
      },
      {
       "status": "active",
-      "image": "events-images/pizza.png",
+      "image": "events-images/pizza.jpg",
       "type": "Lunch",  
       "datetime": "Wednesday Feb 24 11:30 AM",
-      "location": "TBD",
+      "location": "LocationTBD",
       "note": ""
      },
      {
@@ -82,7 +82,7 @@
       "image": "events-images/bear.png",
       "type": "Meeting",  
       "datetime": "March 2026",
-      "location": "N/A",
+      "location": "",
       "note": "NO MEETING DUE TO LINDA'S SURGERY"
      }
 
