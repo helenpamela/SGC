@@ -2,6 +2,203 @@
 
 const meetings = {
 
+  "202612": {
+    title: "December 2026",
+    month: "December",
+    year: 2026,
+    meetingCancelled: false, // true or false
+    cancelReasonImage: "none-images/201005-no-mtg.png", 
+    cancelMessage: "We'll Be Together Again Soon ✨",
+
+    final_agenda: [
+      {
+        type: "pdf",
+        label: "Agenda",
+        src: "https://drive.google.com/file/d/1zi-vNHWGZdcGkeKL7ypGKmoWnbo3z-pj/preview"
+      }
+    ],
+
+    teacher_only: {
+      working_agenda: [
+        {
+          type: "pdf",
+          label: "Working Agenda",
+          src: "https://drive.google.com/file/d/1zpjpHjolXCcNksWElv0aUdJ9RJ-N4aL5/preview"
+        }
+      ]
+    },
+
+    announcements: [
+      {
+        type: "pdf",
+        label: "December Happiness Calendar from Greater Good Science Center",
+        src: "https://drive.google.com/file/d/17smtdbAJnqXVPpDvv1-ghUMZSKjZrYwU/preview"
+      } 
+    ],
+
+    intention: [
+      {
+        type: "",
+        label: "",
+        src: ""
+      }
+
+    ],
+
+    vision: [
+      {
+        type: "",
+        label: "",
+        src: ""
+      }
+    ],
+
+    lovingkindness: [
+      {
+        type: "pdf",
+        label: "Spread Lovingkindness Prayer",
+        src: "https://drive.google.com/file/d/1Kg3yvdinnPVAocKLKSftmrxeulkQGntc/preview"
+      },
+      {
+        type: "audio",
+        label: "Spread Lovingkindness Prayer - Mina",
+        src: "audio/SpreadLovingKindness_Mina.mp3"
+      }
+    ],
+
+    invocation: [
+      {
+        type: "",
+        label: "",
+        src: ""
+      }
+    ],
+
+    focus: {
+      title: "Wreath",
+
+      items: [
+        {
+          type: "image",
+          src: "flower-images/202612-wreath.png"
+        },
+        {
+          type: "image",
+          src: "flower-images/202612-wreath-properties.png"
+        },
+        {
+        type: "pdf",
+        label: "The Wreath in Parts",
+        src: "https://drive.google.com/file/d/1t4OgrKrxb1rctiyc2RBmp7ioDr2oJvXi/preview"
+        },
+        {
+        type: "pdf",
+        label: "Wreath Meaning - Article",
+        src: "https://drive.google.com/file/d/18J4TW43GM7BPSjWv-yC_2qfyIa_i9Ano/preview"
+        }   
+
+      ]
+    },
+
+    practice: {
+      title: "Giving & Receiving",
+      items: [
+        {
+          type: "pdf",
+          label: "Giving & Receiving Quotes from Cliff Notes",
+          src: "https://drive.google.com/file/d/18C5F6vEOLAGhbbIOEri0WrPmnAXAcmE3/preview"
+        },
+        {
+          type: "pdf",
+          label: "Law of Giving Images/Quotes",
+          src: "https://drive.google.com/file/d/1zJFPKKZVmAMTo4dcAZkqO68OpTcA-CM-/preview"
+        }, 
+        {
+          type: "pdf",
+          label: "Importance of Giving & Receiving - Bob Proctor Article",
+          src: "https://drive.google.com/file/d/1dDd0zDswsJHW8sdTmwFw4m-HJ1liC1je/preview"
+        },
+        {
+          type: "pdf",
+          label: "Universal Law of Giving & Receiving - AI Article",
+          src: "https://drive.google.com/file/d/1awV064bvqT8AhjcGn6kEGRkuHIhgG_AG/preview"
+        },         
+
+      ]
+    },
+
+    affirmation: [
+      {
+        type: "image",
+        src: "affirmation-images/202612-affirmation.png"
+      }
+    ],
+
+    luminary: {
+      title: "",
+      items: [
+        {
+          type: "",
+          label: "",
+          src: ""
+        },
+         {
+          type: "",
+          label: "",
+          src: ""
+        }
+    
+      ]
+    },
+
+    meditation: {
+      title: "",
+      items: [
+        {
+          type: "",
+          label: "",
+          src: ""
+        }
+      ]
+    },
+
+    tags: ["wreath", "giving", "receiving", "burning", "bowl", "christmas"],
+
+    topic: {
+      title: "Burning Bowl Ceremony & Christmas Party",
+      items: [
+        {
+          type: "pdf",
+          label: "Burning Bowl Instructions and Statements",
+          src: "https://drive.google.com/file/d/1Uhe2bNWGcZ-sIWGfuN7DWCb7RQ9qUbjV/view?usp=drive_link"
+  
+        },
+    
+        {
+          type: "image",
+          label: "Group Photo - Christmas 2026",
+          src: "topic-photos/202612-GroupPhoto-Christmas2026.jpg"
+        },
+   
+
+      ]
+    },
+
+    other: [
+      {
+        type: "",
+        label: "",
+        src: ""
+      },
+      {
+        type: "",
+        label: "",
+        src: ""
+      }
+
+    ]
+  },
+ 
   "202611": {
     title: "November 2026",
     month: "November",
@@ -76,9 +273,14 @@ const meetings = {
 
     lovingkindness: [
       {
-        type: "",
-        label: "",
-        src: ""
+        type: "pdf",
+        label: "Spread Lovingkindness Prayer",
+        src: "https://drive.google.com/file/d/1Kg3yvdinnPVAocKLKSftmrxeulkQGntc/preview"
+      },
+      {
+        type: "audio",
+        label: "Spread Lovingkindness Prayer - Mina",
+        src: "audio/SpreadLovingKindness_Mina.mp3"
       }
     ],
 
@@ -284,9 +486,14 @@ const meetings = {
 
     lovingkindness: [
       {
-        type: "",
-        label: "",
-        src: ""
+        type: "pdf",
+        label: "Spread Lovingkindness Prayer",
+        src: "https://drive.google.com/file/d/1Kg3yvdinnPVAocKLKSftmrxeulkQGntc/preview"
+      },
+      {
+        type: "audio",
+        label: "Spread Lovingkindness Prayer - Mina",
+        src: "audio/SpreadLovingKindness_Mina.mp3"
       }
     ],
 
