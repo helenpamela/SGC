@@ -170,7 +170,7 @@ const meetings = {
         {
           type: "pdf",
           label: "Burning Bowl Instructions and Statements",
-          src: "https://drive.google.com/file/d/1Uhe2bNWGcZ-sIWGfuN7DWCb7RQ9qUbjV/view?usp=drive_link"
+          src: "https://drive.google.com/file/d/1Uhe2bNWGcZ-sIWGfuN7DWCb7RQ9qUbjV/preview"
   
         },
     
