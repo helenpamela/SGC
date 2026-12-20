@@ -170,16 +170,9 @@ const meetings = {
         {
           type: "pdf",
           label: "Burning Bowl Instructions and Statements",
-          src: "https://drive.google.com/file/d/1Uhe2bNWGcZ-sIWGfuN7DWCb7RQ9qUbjV/preview"
-  
-        },
-    
-        {
-          type: "image",
-          label: "Group Photo - Christmas 2026",
-          src: "topic-photos/202612-GroupPhoto-Christmas2026.jpg"
-        }
-   
+          src: "https://drive.google.com/file/d/1Uhe2bNWGcZ-sIWGfuN7DWCb7RQ9qUbjV/preview" 
+        }    
+       
 
       ]
     },
