@@ -178,7 +178,7 @@ const meetings = {
           type: "image",
           label: "Group Photo - Christmas 2026",
           src: "topic-photos/202612-GroupPhoto-Christmas2026.jpg"
-        },
+        }
    
 
       ]
@@ -526,7 +526,7 @@ const meetings = {
           type: "",
           label: "",
           src: ""
-        },        
+        }        
 
       ],
     },
