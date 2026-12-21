@@ -11361,7 +11361,7 @@ const meetings = {
         {
           type: "pdf",
           label: "6 Affirmation Cards",
-          src: "https://drive.google.com/file/d/1i9zutLRUhh2aeiEj15W1-VQHMk_mbAqR/preview"
+          src: "https://drive.google.com/file/d/10CBT2oLgTr1l_LJiNQre04DYSDz7KSp2/preview"
         },
         
    
@@ -11374,6 +11374,11 @@ const meetings = {
         type: "pdf",
         label: "Invocation",
         src: "https://drive.google.com/file/d/1sXAvIy96FJVNoTJktqIJjzQJdn1cHmyK/preview"
+      },
+      {
+        type: "pdf",
+        label: "Patricia Cota-Robles roller ball for invovation",
+        src: "https://drive.google.com/file/d/125Tv2YYR8v4tnUm-_kI8rfEO4npLrBJt/preview"
       },
       {
         type: "",
@@ -11461,11 +11466,7 @@ const meetings = {
           type: "image",
           src: "flower-images/202109-peppermint-eo-properties.png"
         },
-        {
-          type: "pdf",
-          label: "Patricia Cota-Robles roller ball",
-          src: "https://drive.google.com/file/d/125Tv2YYR8v4tnUm-_kI8rfEO4npLrBJt/preview"
-        },
+       
         {
           type: "pdf",
           label: "Peppermint Essential Oil",
@@ -11551,16 +11552,11 @@ const meetings = {
       items: [
         {
           type: "pdf",
-          label: "Abraham Worksheet",
+          label: "Abraham Worksheet - See October 2021 for answers.",
           src: "https://drive.google.com/file/d/1dIRm0t_csrz2xP_ZhHRnYkGRqp6kcDcf/preview"
-  
-        },
+        }
     
-        {
-          type: "",
-          label: "",
-          src: ""
-        },
+    
    
 
       ]
@@ -12311,11 +12307,7 @@ const meetings = {
         label: "A Way of Starting the Day",
         src: "https://drive.google.com/file/d/1PRR-9VEJnvzwToW7x9CtW6MkSinZQ6fB/preview"
       }, 
-      {
-        type: "pdf",
-        label: "Quick Coherence Log",
-        src: "https://drive.google.com/file/d/1ulfnWA6SMQbuhyAEAnKanC3JUEI4kecs/preview"
-      }, 
+      
       {
         type: "pdf",
         label: "Aging Guidelines",
@@ -12407,6 +12399,11 @@ const meetings = {
         }, 
         {
           type: "pdf",
+          label: "Quick Coherence Log",
+          src: "https://drive.google.com/file/d/1ulfnWA6SMQbuhyAEAnKanC3JUEI4kecs/preview"
+        }, 
+        {
+          type: "pdf",
           label: "HeartMath Quotes",
           src: "https://drive.google.com/file/d/1NoFNhwbSNwgN2hFCGrxhAR57DC3dwKMY/preview"
         }, 
@@ -12462,9 +12459,9 @@ const meetings = {
       title: "Watch Movie",
       items: [
         {
-          type: "",
-          label: "",
-          src: "none-images/no-topic.jpg"
+          type: "text",
+          label: "Didn't watch movie. Just chatted.",
+          src: ""
   
         },
     
@@ -12567,25 +12564,13 @@ const meetings = {
           label: "Ox or Bull Symbolism",
           src: "https://drive.google.com/file/d/1Q8PFU9ZpOlCtL_Ye6Xzie2u5GUXDCxtV/preview"
         },
-        {
-          type: "pdf",
-          label: "Set Your Vision form",
-          src: "https://drive.google.com/file/d/1_4q5SC02ekb9KKXcftGnIiLmFrX_V_yt/preview"
-        },
-        {
-          type: "pdf",
-          label: "Set Your Vision for 2021",
-          src: "https://drive.google.com/file/d/1I2NOxNeC58dDdGFUXLQbAIz6yQoMpAty/preview"
-        },
+        
         {
           type: "pdf",
           label: "Stuffed Ox from Linda",
           src: "https://drive.google.com/file/d/1EuPPa6EeZeIFaepsV8UyUfnyQnrunxCk/preview"
         }
-
-
-
-    
+  
 
       ]
     },
@@ -12634,7 +12619,7 @@ const meetings = {
       ]
     },
 
-    tags: ["animal", "cliff notes", "vision boards", "ox", "centering"],
+    tags: ["animal", "cliff notes", "vision boards", "ox", "centering", "vision"],
 
     topic: {
       title: "Cliff Notes & Vision Boards",
@@ -12645,12 +12630,22 @@ const meetings = {
           src: "https://drive.google.com/file/d/1e7_9MzVsGo_al5RCPg1Rzy3tfwFT2H3R/preview"
   
         },
+        {
+          type: "pdf",
+          label: "Set Your Vision form",
+          src: "https://drive.google.com/file/d/1_4q5SC02ekb9KKXcftGnIiLmFrX_V_yt/preview"
+        },
+        {
+          type: "pdf",
+          label: "Set Your Vision for 2021",
+          src: "https://drive.google.com/file/d/1I2NOxNeC58dDdGFUXLQbAIz6yQoMpAty/preview"
+        },
     
         {
           type: "",
           label: "",
           src: ""
-        },
+        }
    
 
       ]
@@ -12692,7 +12687,7 @@ const meetings = {
         {
           type: "pdf",
           label: "Working Agenda",
-          src: "https://drive.google.com/file/d/1co6US_c89IQuj8Agd_q-rWYpXAULJ1BW/preview"
+          src: "https://drive.google.com/file/d/1cUTWbI5Cj0LMRwaRQB9OOhk7Q654bNp-/preview"
         }
       ]
     },
@@ -12782,7 +12777,22 @@ const meetings = {
           type: "pdf",
           label: "Chanting Definitions",
           src: "https://drive.google.com/file/d/15giCqeEI0hx_cdg1B_vJpe6BGP0DhW6B/preview"
-        }        
+        },
+        {
+          type: "pdf",
+          label: "Article - What is Chanting and Why Do It?",
+          src: "https://drive.google.com/file/d/1yCgRYI7C7l02VR_JYclpQOVXWnwTiLXK/preview"
+        },
+        {
+          type: "pdf",
+          label: "Article - Science & Benefits of Chanting",
+          src: "https://drive.google.com/file/d/1Hpg7rukG81bg1gUXkQgW3CDIz2lq2ooR/preview"
+        },
+        {
+          type: "pdf",
+          label: "Article - 14 Proven Scientific Health Benefits of Chanting",
+          src: "https://drive.google.com/file/d/12tVUadR7EkFs4oeMKklDN2a8lgQN1K3_/preview"
+        }           
 
       ],
     },
