@@ -11705,7 +11705,7 @@ const meetings = {
         {
           type: "pdf",
           label: "Mindful Eating",
-          src: "https://drive.google.com/file/d/1chZ5fOae20bhhKecMW2o7YOzo56lj2Q-/preview"
+          src: "https://drive.google.com/file/d/1OnkkHSSo3H5jL7COog0pZTjsS-N5qFrQ/preview"
         },
         {
           type: "",
