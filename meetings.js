@@ -11318,7 +11318,7 @@ const meetings = {
         },
         {
           type: "image",
-          label: "Kyle Gray book - Raise Your Vibration",
+          label: "Kyle Gray book - Raise Your Vibration -present from Linda",
           src: "luminary-images/202110-kyle-gray-book-raise-your-vibration.png"
         },
 
@@ -11377,7 +11377,7 @@ const meetings = {
       },
       {
         type: "pdf",
-        label: "Patricia Cota-Robles roller ball for invovation",
+        label: "Patricia Cota-Robles roller ball for invocation",
         src: "https://drive.google.com/file/d/125Tv2YYR8v4tnUm-_kI8rfEO4npLrBJt/preview"
       },
       {
